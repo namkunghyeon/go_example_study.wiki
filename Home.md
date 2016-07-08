@@ -8,4 +8,5 @@
  - export PATH=$PATH:$GOROOT/bin
 
 3. 프로젝트 설정
- - 
+ - export GOPATH=~/Work/go_example
+ - export PATH=$PATH:$GOPATH/bin
