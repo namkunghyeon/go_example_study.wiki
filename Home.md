@@ -1,0 +1,7 @@
+1. 설치
+ - https://golang.org/doc/install
+ - PC에 맞는 파일 다운로드
+2. 설정
+ - vi ~/.bash_profile
+ - export GOROOT=/usr/local/go
+ - export PATH=$PATH:$GOROOT/bin
